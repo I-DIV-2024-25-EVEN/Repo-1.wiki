@@ -1,2 +1,1 @@
-Miniature machine tool
-Design a semi automated scroll saw machine that is user friendly,portable, efficient and suitable for precision and safety tasks. The machine should be compact (1ft *  1ft), lightweight (800 gram), and made from durable materials foam, thermocol sheet. This machine holds belt drive mechanism powered by DC motor with speed controller and IR sensor.
+Question answer
