@@ -22,8 +22,6 @@ soln.Electrically powered using a small DC motor.
   
 e.What safety features are required?
 
-
-***
 soln.Transparent safety guard, stable base, limited blade exposure.
 
 
