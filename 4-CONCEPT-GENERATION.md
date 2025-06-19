@@ -1,1 +1,1 @@
-photo
+https://sites.google.com/kletech.ac.in/sangam/home
